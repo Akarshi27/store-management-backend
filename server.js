@@ -12,6 +12,13 @@ const app = express();
 
 app.use(express.json());
 
+
+// ROOT ROUTE (add this)
+app.get("/", (req, res) => {
+  res.send("Store Management Backend API is running");
+});
+
+
 app.use("/api", productRoutes);
 
 app.use(errorHandler);
